@@ -1,0 +1,10 @@
+[
+    {
+        "ip": "91.192.93.80",
+        "port": 2054,
+        "x2": true,
+        "name": "Vilian Online",
+        "online": 0,
+        "maxonline": 50
+    }
+]
