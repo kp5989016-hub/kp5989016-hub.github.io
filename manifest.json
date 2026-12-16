@@ -280,7 +280,7 @@
     "data/AA/timecyc(1).dat": {
       "hash": "5d07a10ae682fb40cdeeac2130d03854525e732ff8eb9289ad02fca776ec1e88",
       "size": 38949,
-      "name": "timecyc_1.dat"
+      "name": "timecyc(1).dat"
     },
     "data/AA/timecyc1.aaa": {
       "hash": "110b41de66ba519b6f41b7a1a6a4b19ae10aebcffdfbabbeb229dc5b7d334b74",
@@ -2187,35 +2187,10 @@
       "size": 11602,
       "name": "data__weapon.dat"
     },
-    "gta_sa.set": {
-      "hash": "dbf03dceb2e4408dbd9e9d24bc093e5659e9c82c0d003b743702f7136f8156d2",
-      "size": 159,
-      "name": "gta_sa.set"
-    },
     "GTASAMP10.b": {
       "hash": "49d1776a09e1e1cd330c5c2c1bd26ffc46128dc8970821975b7bcb945eb228b9",
       "size": 130000,
       "name": "GTASAMP10.b"
-    },
-    "GTASAsf1.b": {
-      "hash": "cc0f1ecc2db9543c35b93c9eb52eb1ee85fb9bf73a81169611091ec6e0ca87d6",
-      "size": 195000,
-      "name": "GTASAsf1.b"
-    },
-    "GTASAsf10.b": {
-      "hash": "cecd33c05f2eddf34f01d4bbbd2f8043277b698ff5503c36e19b115afbec7c6d",
-      "size": 130000,
-      "name": "GTASAsf10.b"
-    },
-    "gtasatelem.set": {
-      "hash": "2a061eb1f2c33320dfbb5e7a8bb74fb26f518673de14f763a0c958d723c2e79b",
-      "size": 392,
-      "name": "gtasatelem.set"
-    },
-    "logcat.txt": {
-      "hash": "374e059896c46116974bdfd1dcac67cc4421ae6261bcb260a493cdb1de632889",
-      "size": 372736,
-      "name": "logcat.txt"
     },
     "models/coll/peds.col": {
       "hash": "d6faa88b9227e6f6fe286f69cfd8d7348229bda267b21125b7daea4d3dd23d10",
@@ -2237,20 +2212,10 @@
       "size": 616708,
       "name": "effects.fxp"
     },
-    "SAMP/crash_log.log": {
-      "hash": "c676090669121a46131843df9d38772d8e9cfd7f773ff60b3189df31cdeaf0e1",
-      "size": 42557,
-      "name": "crash_log.log"
-    },
-    "SAMP/crashdump.log": {
-      "hash": "fd0d66216651624f3b641aac65877ced59b60a0a23785e84ac8e72814abe363c",
-      "size": 20532,
-      "name": "crashdump.log"
-    },
     "SAMP/fonts/Arial Black.ttf": {
       "hash": "7ac8c793fdc0b68aa43379600a684d2b5a52a022b363a3926c5b298d93bc0145",
       "size": 119492,
-      "name": "Arial.Black.ttf"
+      "name": "Arial Black.ttf"
     },
     "SAMP/fonts/arial.ttf": {
       "hash": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
@@ -2275,17 +2240,17 @@
     "SAMP/fonts/Comic Sans MS.ttf": {
       "hash": "da6bd53ea1f8259e41b198d75e187676c6355086ea8cb3cb0e1690d5237f82a4",
       "size": 132832,
-      "name": "Comic.Sans.MS.ttf"
+      "name": "Comic Sans MS.ttf"
     },
     "SAMP/fonts/Courier New.ttf": {
       "hash": "87afb7f44e9ef6251fe769339f18ae4a2ca36aab1396874bedfc4b64bcea12a9",
       "size": 690208,
-      "name": "Courier.New.ttf"
+      "name": "Courier New.ttf"
     },
     "SAMP/fonts/Engravers MT.ttf": {
       "hash": "944dd47cc65586f54d83ed55d654c82b179111b2651e6e1d575c2f4bda55085c",
       "size": 49768,
-      "name": "Engravers.MT.ttf"
+      "name": "Engravers MT.ttf"
     },
     "SAMP/fonts/Fixedsys.ttf": {
       "hash": "6ee0f3573bc5e33e93b616ef6282f49bc0e227a31aa753ac76ed2e3f3d02056d",
@@ -2295,7 +2260,7 @@
     "SAMP/fonts/Franklin Gothic Medium.ttf": {
       "hash": "6644252484bd23330d160c634eb4fc2568fe43916f04139f743be0adb79025ed",
       "size": 122352,
-      "name": "Franklin.Gothic.Medium.ttf"
+      "name": "Franklin Gothic Medium.ttf"
     },
     "SAMP/fonts/Georgia.ttf": {
       "hash": "46a57e3971f92d2359759f1cf0cc6706def7010a145786cf15c199e44ef9b061",
@@ -2315,22 +2280,22 @@
     "SAMP/fonts/Lucida Console.ttf": {
       "hash": "6ddf64ee896d24cf9908f115ae220a7cfa18dc034bc4a68e4db68dcd57c71512",
       "size": 115068,
-      "name": "Lucida.Console.ttf"
+      "name": "Lucida Console.ttf"
     },
     "SAMP/fonts/Lucida Sans Unicode.ttf": {
       "hash": "8e03e8c39b91d35dfbe5a91f5f2cb6b9afc25d6eaf71363457dfd2a68b71eac4",
       "size": 323980,
-      "name": "Lucida.Sans.Unicode.ttf"
+      "name": "Lucida Sans Unicode.ttf"
     },
     "SAMP/fonts/Monotype Corsiva.ttf": {
       "hash": "a6f6dacb871be365ad93fe1aab09332f768cd2aa35fdfca8e0053a38f5a2662b",
       "size": 157360,
-      "name": "Monotype.Corsiva.ttf"
+      "name": "Monotype Corsiva.ttf"
     },
     "SAMP/fonts/Palatino Linotype.ttf": {
       "hash": "80d79cb49ca8562bb8cd230b0787177434fa2840cff732c7f047453081afa730",
       "size": 489884,
-      "name": "Palatino.Linotype.ttf"
+      "name": "Palatino Linotype.ttf"
     },
     "SAMP/fonts/sampaux3.ttf": {
       "hash": "3adfe84498e8951e61ece57ad08de21b95d162697517291564ae6ef3a8790c1b",
@@ -2340,12 +2305,12 @@
     "SAMP/fonts/Segoe Script.ttf": {
       "hash": "8f6328619340426b2c985f6fd305bb64d164b20b20a5b493a21533761bd5d631",
       "size": 620204,
-      "name": "Segoe.Script.ttf"
+      "name": "Segoe Script.ttf"
     },
     "SAMP/fonts/Segoe UI.ttf": {
       "hash": "3745c347d168dd938971aed573ab2140b6a766f658c4f353f06ddc05e976ff7a",
       "size": 34164,
-      "name": "Segoe.UI.ttf"
+      "name": "Segoe UI.ttf"
     },
     "SAMP/fonts/Tahoma.ttf": {
       "hash": "08f45bf539954d3252df97a2ae563362ed2ad5ebe05f2d1f2bc54b931e4d0550",
@@ -2355,12 +2320,12 @@
     "SAMP/fonts/Times New Roman.ttf": {
       "hash": "51966b27ce9d5a3f58bc4890b98bdd08efd9683b9265251ddaf09b8965a849ea",
       "size": 347988,
-      "name": "Times.New.Roman.ttf"
+      "name": "Times New Roman.ttf"
     },
     "SAMP/fonts/Trebuchet MS.ttf": {
       "hash": "9cf5777ebf93e9193d25ec0697976bb2dcad1637b73e9e36cfbf18d26ef262a9",
       "size": 134108,
-      "name": "Trebuchet.MS.ttf"
+      "name": "Trebuchet MS.ttf"
     },
     "SAMP/fonts/Verdana.ttf": {
       "hash": "bc37c47381fa77b1b3c755fd699a1d22b5230db273b6b3b56c4e5ffd4ee6a9ad",
@@ -2401,11 +2366,6 @@
       "hash": "898187aaa1374c8193ad02526c2fa6268b6a2320d70e18bfabd0c326dfcc460a",
       "size": 89349,
       "name": "SAMP__SAMP.ide"
-    },
-    "SAMP/samp_log.txt": {
-      "hash": "9bb451e0964fd0cc7f7659c82bffd96a919f72d132b83ea28bf49a54d66f4d77",
-      "size": 13387,
-      "name": "samp_log.txt"
     },
     "SAMP/script.img": {
       "hash": "99053a8ebc73015ca554f20e74f46b910a356049c2ec624afbcae8607add211d",
@@ -3030,7 +2990,7 @@
     "texdb/txd/txd.txt~": {
       "hash": "553b345162e960e8d10b11ea70cf2de62e71ba0885e3a37b2a678c7ce09484bc",
       "size": 56225,
-      "name": "txd.txt_1"
+      "name": "txd.txt~"
     },
     "texdb/txd/txd.unc.tmb": {
       "hash": "a1c76e90c74ce42e9432731a1dd243b40e1370ebf8cb67d0d9b2d3c411717cf1",
